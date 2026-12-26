@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đổi Giọng Nói</string>
+    <string name="btn_start">BẮT ĐẦU (LIVE)</string>
+    <string name="btn_stop">DỪNG LẠI</string>
+    <string name="status_idle">Trạng thái: Đang dừng</string>
+    <string name="status_running">Trạng thái: Đang đổi giọng trực tiếp…</string>
+    <string name="hint_headphone">⚠️ Nên đeo tai nghe để tránh hú/vọng tiếng (feedback).</string>
+</resources>
